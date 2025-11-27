@@ -1,0 +1,153 @@
+-----------------------------------
+SUL:
+-----------------------------------
+en
+sh ip interface brief
+config ter
+router bgp 50
+neighbor 10.0.0.26 remote-as 300
+exit
+end
+sh ip bgp summary
+
+config ter
+router ospf 1
+network 10.0.0.10 0.0.0.3 area 0
+network 10.0.0.13 0.0.0.3 area 0
+network 10.0.0.25 0.0.0.3 area 0
+exit
+end
+show ip bgp summary
+show ip ospf neighbor
+
+-----------------------------------
+SUL_ABR:
+-----------------------------------
+en
+sh ip interface brief
+config ter
+router bgp 300
+neighbor 10.0.0.25 remote-as 50
+exit
+end
+sh ip bgp summary
+
+config ter
+router ospf 1
+network 10.0.0.26 0.0.0.3 area 0
+network 10.0.0.49 0.0.0.3 area 3
+network 10.0.0.53 0.0.0.3 area 3
+exit
+end
+show ip bgp summary
+show ip ospf neighbor
+
+-----------------------------------
+SUL_C9_C10:
+-----------------------------------
+en
+sh ip interface brief
+
+config ter
+router ospf 1
+network 10.0.0.50 0.0.0.3 area 3
+network 10.0.0.97 0.0.0.3 area 3
+network 10.0.0.101 0.0.0.3 area 3
+exit
+end
+show ip ospf neighbor
+
+-----------------------------------
+SUL_C11_C12:
+-----------------------------------
+en
+sh ip interface brief
+
+config ter
+router ospf 1
+network 10.0.0.54 0.0.0.3 area 3
+network 10.0.0.105 0.0.0.3 area 3
+network 10.0.0.109 0.0.0.3 area 3
+exit
+end
+show ip ospf neighbor
+
+-----------------------------------
+SUL_C9:
+-----------------------------------
+en
+sh ip interface brief
+config ter
+
+interface g0/0
+ip helper-address 10.10.9.2
+no shut
+exit
+
+router ospf 1
+network 10.0.0.98 0.0.0.3 area 3
+network 10.0.0.145 0.0.0.3 area 3
+network 10.10.9.128 0.0.0.15 area 3
+exit
+end
+show ip ospf neighbor
+
+-----------------------------------
+SUL_C10:
+-----------------------------------
+en
+sh ip interface brief
+config ter
+
+interface g0/0
+ip helper-address 10.10.9.2
+no shut
+exit
+
+router ospf 1
+network 10.0.0.102 0.0.0.3 area 3
+network 10.0.0.146 0.0.0.3 area 3
+network 10.10.9.144 0.0.0.15 area 3
+exit
+end
+show ip ospf neighbor
+
+-----------------------------------
+SUL_C11:
+-----------------------------------
+en
+sh ip interface brief
+config ter
+
+interface g0/0
+ip helper-address 10.10.9.2
+no shut
+exit
+
+router ospf 1
+network 10.0.0.106 0.0.0.3 area 3
+network 10.0.0.149 0.0.0.3 area 3
+network 10.10.9.160 0.0.0.15 area 3
+exit
+end
+show ip ospf neighbor
+
+-----------------------------------
+SUL_C12:
+-----------------------------------
+en
+sh ip interface brief
+config ter
+
+interface g0/0
+ip helper-address 10.10.9.2
+no shut
+exit
+
+router ospf 1
+network 10.0.0.110 0.0.0.3 area 3
+network 10.0.0.150 0.0.0.3 area 3
+network 10.10.9.176 0.0.0.15 area 3
+exit
+end
+show ip ospf neighbor

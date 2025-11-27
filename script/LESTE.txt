@@ -1,0 +1,150 @@
+-----------------------------------
+LESTE:
+-----------------------------------
+en
+sh ip interface brief
+config ter
+router bgp 50
+neighbor 10.0.0.22 remote-as 200
+end
+sh ip bgp summary
+
+config ter
+router ospf 1
+network 10.0.0.6 0.0.0.3 area 0
+network 10.0.0.9 0.0.0.3 area 0
+network 10.0.0.21 0.0.0.3 area 0
+exit
+end
+sh ip ospf neighbor
+
+-----------------------------------
+LESTE_ABR:
+-----------------------------------
+en
+sh ip interface brief
+config ter
+router bgp 200
+neighbor 10.0.0.21 remote-as 50
+end
+sh ip bgp summary
+
+config ter
+router ospf 1
+network 10.0.0.22 0.0.0.3 area 0
+network 10.0.0.41 0.0.0.3 area 2
+network 10.0.0.45 0.0.0.3 area 2
+exit
+end
+sh ip ospf neighbor
+
+-----------------------------------
+LESTE_C5_C6:
+-----------------------------------
+en
+sh ip interface brief
+
+config ter
+router ospf 1
+network 10.0.0.42 0.0.0.3 area 2
+network 10.0.0.81 0.0.0.3 area 2
+network 10.0.0.85 0.0.0.3 area 2
+exit
+end
+sh ip ospf neighbor
+
+-----------------------------------
+LESTE_C7_C8:
+-----------------------------------
+en
+sh ip interface brief
+
+config ter
+router ospf 1
+network 10.0.0.46 0.0.0.3 area 2
+network 10.0.0.89 0.0.0.3 area 2
+network 10.0.0.93 0.0.0.3 area 2
+exit
+end
+sh ip ospf neighbor
+
+-----------------------------------
+LESTE_C5:
+-----------------------------------
+en
+sh ip interface brief
+config ter
+
+interface g0/0
+ip helper-address 10.10.9.2
+no shut
+exit
+
+router ospf 1
+network 10.0.0.82 0.0.0.3 area 2
+network 10.0.0.137 0.0.0.3 area 2
+network 10.10.9.64 0.0.0.15 area 2
+exit
+exit
+end
+sh ip ospf neighbor
+
+-----------------------------------
+LESTE_C6:
+-----------------------------------
+en
+sh ip interface brief
+config ter
+
+interface g0/0
+ip helper-address 10.10.9.2
+no shut
+exit
+
+router ospf 1
+network 10.0.0.86 0.0.0.3 area 2
+network 10.0.0.138 0.0.0.3 area 2
+network 10.10.9.80 0.0.0.15 area 2
+exit
+end
+sh ip ospf neighbor
+
+-----------------------------------
+LESTE_C7:
+-----------------------------------
+en
+sh ip interface brief
+config ter
+
+interface g0/0
+ip helper-address 10.10.9.2
+no shut
+exit
+
+router ospf 1
+network 10.0.0.90 0.0.0.3 area 2
+network 10.0.0.141 0.0.0.3 area 2
+network 10.10.9.96 0.0.0.15 area 2
+exit
+end
+sh ip ospf neighbor
+
+-----------------------------------
+LESTE_C8:
+-----------------------------------
+en
+sh ip interface brief
+config ter
+
+interface g0/0
+ip helper-address 10.10.9.2
+no shut
+exit
+
+router ospf 1
+network 10.0.0.94 0.0.0.3 area 2
+network 10.0.0.142 0.0.0.3 area 2
+network 10.10.9.112 0.0.0.15 area 2
+exit
+end
+sh ip ospf neighbor

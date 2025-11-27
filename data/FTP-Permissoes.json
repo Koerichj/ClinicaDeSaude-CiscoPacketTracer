@@ -1,0 +1,74 @@
+{
+  "C01": [
+    {
+      "username": "c01-ti-admin",
+      "permissions": [
+        "R",
+        "W",
+        "D",
+        "Rename",
+        "List"
+      ]
+    },
+    {
+      "username": "c01-medico-01",
+      "permissions": [
+        "R",
+        "W",
+        "List"
+      ]
+    },
+    {
+      "username": "c01-enf-01",
+      "permissions": [
+        "R",
+        "W",
+        "List"
+      ]
+    },
+    {
+      "username": "c01-triag-01",
+      "permissions": [
+        "R",
+        "W",
+        "List"
+      ]
+    },
+    {
+      "username": "c01-recep-01",
+      "permissions": [
+        "R",
+        "W",
+        "List"
+      ]
+    }
+  ],
+  "C02": [
+    {
+      "username": "c02-ti-admin",
+      "permissions": [
+        "R",
+        "W",
+        "D",
+        "Rename",
+        "List"
+      ]
+    },
+    {
+      "username": "c02-medico-01",
+      "permissions": [
+        "R",
+        "W",
+        "List"
+      ]
+    },
+    {
+      "username": "c02-recep-01",
+      "permissions": [
+        "R",
+        "W",
+        "List"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "C01": [
+    {"username":"c01-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c01-medico-01","password":"123456","permissions":["R","W","List"]},
+    {"username":"c01-enf-01","password":"123456","permissions":["R","W","List"]},
+    {"username":"c01-triag-01","password":"123456","permissions":["R","W","List"]},
+    {"username":"c01-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C02": [
+    {"username":"c02-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c02-medico-01","password":"123456","permissions":["R","W","List"]},
+    {"username":"c02-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C03": [
+    {"username":"c03-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c03-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C04": [
+    {"username":"c04-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c04-medico-01","password":"123456","permissions":["R","W","List"]},
+    {"username":"c04-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C05": [
+    {"username":"c05-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c05-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C06": [
+    {"username":"c06-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c06-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C07": [
+    {"username":"c07-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c07-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C08": [
+    {"username":"c08-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c08-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C09": [
+    {"username":"c09-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c09-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C10": [
+    {"username":"c10-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c10-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C11": [
+    {"username":"c11-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c11-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C12": [
+    {"username":"c12-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c12-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C13": [
+    {"username":"c13-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c13-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C14": [
+    {"username":"c14-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c14-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C15": [
+    {"username":"c15-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c15-recep-01","password":"123456","permissions":["R","W","List"]}
+  ],
+  "C16": [
+    {"username":"c16-ti-admin","password":"123456","permissions":["R","W","D","Rename","List"]},
+    {"username":"c16-recep-01","password":"123456","permissions":["R","W","List"]}
+  ]
+}
